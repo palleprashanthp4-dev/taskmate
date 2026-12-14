@@ -15,7 +15,9 @@ jobs:
 
       - name: Check project files
         run: |
-          ls
+          pwd
+          ls -la
+          ls -la Dockerfile
           test -f index.html
           test -f style.css
           test -f script.js
